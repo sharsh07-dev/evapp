@@ -1,12 +1,14 @@
 import { useMemo } from 'react'
+import { Car, Wrench, Zap } from 'lucide-react'
 import { useAuthStore } from '@/store/authStore'
 import { useDataStore } from '@/store/dataStore'
 import { fmtRs, fmtNum, getBattColor } from '@/utils/format'
 
 function InfoRow({ label, value }: { label: string; value: string }) {
   return (
-    <div style={{ display: 'flex', justifyContent: 'space-between', padding: '.55rem 0', borderBottom: '1px solid var(--border)', fontSize: '.85rem' }}>
-      <span style={{ color: 'var(--muted)' }}>{label}</span><span style={{ fontWeight: 600 }}>{value}</span>
+    <div style={{ display: 'flex', justifyContent: 'space-between', padding: '.6rem 0', borderBottom: '1px solid var(--border)', fontSize: '.85rem' }}>
+      <span style={{ color: 'var(--muted)' }}>{label}</span>
+      <span style={{ fontWeight: 700 }}>{value}</span>
     </div>
   )
 }
@@ -17,23 +19,33 @@ export default function DriverVehicle() {
   const trips = useMemo(() => getDriverTrips(user?.id || ''), [user, getDriverTrips])
   const v = trips[0]
 
-  if (!v) return <div className="page"><div style={{ padding: '1.8rem', color: 'var(--muted)' }}>No vehicle data found.</div></div>
+  if (!v) {
+    return (
+      <div className="page">
+        <div className="page-body" style={{ color: 'var(--muted)' }}>No vehicle data found.</div>
+      </div>
+    )
+  }
 
   const battColor = getBattColor(v.battery_percentage)
 
   return (
     <div className="page fade-up">
-      <div className="topbar"><div className="topbar-title">🚗 My Vehicle</div></div>
-      <div style={{ padding: '1.8rem' }}>
+      <div className="topbar">
+        <div className="topbar-title"><Car size={20} color="#4D6CFA" /> My Vehicle</div>
+      </div>
+
+      <div className="page-body">
         <div className="grid-2" style={{ marginBottom: '1.5rem' }}>
-          {/* Vehicle profile */}
           <div className="card">
-            <div style={{ display: 'flex', gap: '1rem', alignItems: 'flex-start', marginBottom: '1.2rem' }}>
-              <div style={{ width: 56, height: 56, borderRadius: 14, background: 'rgba(0,212,170,.15)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '1.8rem' }}>🚗</div>
+            <div style={{ display: 'flex', gap: '1rem', alignItems: 'center', marginBottom: '1.2rem' }}>
+              <div style={{ width: 52, height: 52, borderRadius: 14, background: '#ECF0FF', color: '#4D6CFA', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                <Car size={24} />
+              </div>
               <div>
-                <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.1rem', fontWeight: 700 }}>{v.vehicle_make} {v.vehicle_model}</div>
-                <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.78rem', color: 'var(--primary)' }}>{v.vehicle_id}</div>
-                <span className={`badge ${v.vehicle_status === 'Active' ? 'badge-success' : 'badge-danger'}`} style={{ marginTop: '.3rem' }}>{v.vehicle_status}</span>
+                <div style={{ fontFamily: 'var(--font-display)', fontSize: '1.15rem', fontWeight: 700 }}>{v.vehicle_make} {v.vehicle_model}</div>
+                <div style={{ fontFamily: 'var(--font-mono)', fontSize: '.78rem', color: 'var(--primary)', fontWeight: 700 }}>{v.vehicle_id}</div>
+                <span className={`badge ${v.vehicle_status === 'Active' ? 'badge-success' : 'badge-danger'}`} style={{ marginTop: '.35rem' }}>{v.vehicle_status}</span>
               </div>
             </div>
             <InfoRow label="Registration" value={v.registration_number} />
@@ -45,15 +57,14 @@ export default function DriverVehicle() {
             <InfoRow label="Insurance Expiry" value={v.insurance_expiry} />
           </div>
 
-          {/* Live battery */}
           <div className="card">
-            <h3 style={{ fontFamily: 'var(--font-display)', marginBottom: '1.2rem' }}>⚡ Live Battery Status</h3>
+            <div className="sec-head"><h3><Zap size={17} color="#D98A1A" /> Live Battery Status</h3></div>
             <div style={{ textAlign: 'center', marginBottom: '1.2rem' }}>
               <svg width="160" height="90" viewBox="0 0 160 90">
-                <rect x="5" y="15" width="145" height="65" rx="8" fill="rgba(255,255,255,.06)" stroke={battColor} strokeWidth="2"/>
-                <rect x="150" y="30" width="8" height="30" rx="3" fill={battColor} opacity="0.6"/>
-                <rect x="12" y="22" width={`${(v.battery_percentage / 100) * 131}`} height="51" rx="5" fill={battColor} opacity="0.85"/>
-                <text x="80" y="53" textAnchor="middle" fill="#fff" fontSize="20" fontWeight="800" fontFamily="Space Grotesk">{v.battery_percentage}%</text>
+                <rect x="5" y="15" width="145" height="65" rx="8" fill="#F4EFE3" stroke={battColor} strokeWidth="2" />
+                <rect x="150" y="30" width="8" height="30" rx="3" fill={battColor} opacity="0.6" />
+                <rect x="12" y="22" width={`${(v.battery_percentage / 100) * 131}`} height="51" rx="5" fill={battColor} opacity="0.85" />
+                <text x="80" y="53" textAnchor="middle" fill="#1A1B25" fontSize="20" fontWeight="800" fontFamily="Fraunces">{v.battery_percentage}%</text>
               </svg>
             </div>
             <InfoRow label="Health" value={v.battery_health_percent + '%'} />
@@ -65,20 +76,19 @@ export default function DriverVehicle() {
           </div>
         </div>
 
-        {/* Maintenance */}
         <div className="card">
-          <h3 style={{ fontFamily: 'var(--font-display)', marginBottom: '1.2rem' }}>🔧 Maintenance & Telemetry</h3>
+          <div className="sec-head"><h3><Wrench size={17} color="#646874" /> Maintenance &amp; Telemetry</h3></div>
           <div className="grid-2">
             <div>
               <div style={{ marginBottom: '1rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '.3rem', fontSize: '.78rem' }}>
-                  <span style={{ color: 'var(--muted)' }}>Tire Health</span>
-                  <span style={{ color: v.tire_health_percent > 70 ? 'var(--success)' : 'var(--danger)', fontWeight: 600 }}>{v.tire_health_percent}%</span>
+                <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '.35rem', fontSize: '.78rem' }}>
+                  <span style={{ color: 'var(--muted)', fontWeight: 600 }}>Tire Health</span>
+                  <span style={{ color: v.tire_health_percent > 70 ? 'var(--success)' : 'var(--danger)', fontWeight: 700 }}>{v.tire_health_percent}%</span>
                 </div>
                 <div className="prog-track"><div className={`prog-fill ${v.tire_health_percent > 70 ? 'prog-green' : 'prog-red'}`} style={{ width: `${v.tire_health_percent}%` }} /></div>
               </div>
               <InfoRow label="Last Service" value={v.last_service_days + ' days ago'} />
-              <InfoRow label="Service Status" value={v.last_service_days < 180 ? '✓ Up to date' : '⚠️ Overdue'} />
+              <InfoRow label="Service Status" value={v.last_service_days < 180 ? 'Up to date' : 'Overdue'} />
               <InfoRow label="Maintenance Cost" value={fmtRs(v.maintenance_cost_rs)} />
               <InfoRow label="Alert" value={v.maintenance_alert || 'None'} />
             </div>

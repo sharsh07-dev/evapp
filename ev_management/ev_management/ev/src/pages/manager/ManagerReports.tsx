@@ -1,15 +1,16 @@
 import { useState, useMemo } from 'react'
+import { Download, FileText } from 'lucide-react'
 import { useAuthStore } from '@/store/authStore'
 import { useDataStore } from '@/store/dataStore'
-import { fmtNum, fmtRs, avg, sum } from '@/utils/format'
+import { fmtNum } from '@/utils/format'
 import toast from 'react-hot-toast'
 
 const REPORT_TYPES = [
-  { id: 'summary',     label: '📊 Fleet Summary' },
-  { id: 'energy',      label: '⚡ Energy Consumption' },
-  { id: 'behaviour',   label: '🧠 Driver Behaviour' },
-  { id: 'maintenance', label: '🔧 Maintenance Status' },
-  { id: 'battery',     label: '🔋 Battery Health' },
+  { id: 'summary',     label: 'Fleet Summary' },
+  { id: 'energy',      label: 'Energy Consumption' },
+  { id: 'behaviour',   label: 'Driver Behaviour' },
+  { id: 'maintenance', label: 'Maintenance Status' },
+  { id: 'battery',     label: 'Battery Health' },
 ]
 
 export default function ManagerReports() {
@@ -51,14 +52,20 @@ export default function ManagerReports() {
     a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }))
     a.download = `voltfleet_${type}_report.csv`
     a.click()
-    toast.success('Report downloaded!')
+    toast.success('Report downloaded')
   }
 
   return (
     <div className="page fade-up">
-      <div className="topbar"><div className="topbar-title">📄 Reports</div></div>
-      <div style={{ padding: '1.8rem' }}>
-        <div className="card" style={{ maxWidth: 600, marginBottom: '1.5rem' }}>
+      <div className="topbar">
+        <div className="topbar-title">
+          <FileText size={20} color="#4D6CFA" />
+          <span>Reports</span>
+        </div>
+      </div>
+
+      <div className="page-body">
+        <div className="card" style={{ maxWidth: 620, marginBottom: '1.5rem' }}>
           <h3 style={{ fontFamily: 'var(--font-display)', marginBottom: '1.2rem' }}>Generate Report</h3>
           <div className="fg">
             <label className="label">Report Type</label>
@@ -68,7 +75,11 @@ export default function ManagerReports() {
           </div>
           <div style={{ display: 'flex', gap: '.75rem', marginTop: '1rem' }}>
             <button className="btn btn-primary" onClick={generateReport}>Preview Report</button>
-            {preview && <button className="btn btn-outline" onClick={downloadCSV}>⬇ Download CSV</button>}
+            {preview && (
+              <button className="btn btn-outline" onClick={downloadCSV}>
+                <Download size={15} /> Download CSV
+              </button>
+            )}
           </div>
         </div>
 

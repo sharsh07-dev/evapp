@@ -9,7 +9,7 @@ export const avg = (arr: number[]) =>
 export const sum = (arr: number[]) => arr.reduce((a, b) => a + b, 0)
 
 export const getScoreColor = (s: number) =>
-  s >= 75 ? '#22C55E' : s >= 50 ? '#F59E0B' : '#EF4444'
+  s >= 75 ? '#4F9A31' : s >= 50 ? '#D98A1A' : '#D93829'
 
 export const getBattColor = (pct: number) =>
-  pct > 50 ? '#22C55E' : pct > 25 ? '#F59E0B' : '#EF4444'
+  pct > 50 ? '#4F9A31' : pct > 25 ? '#D98A1A' : '#D93829'
