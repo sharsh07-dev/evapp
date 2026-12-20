@@ -1,0 +1,190 @@
+[
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_warning.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_warning.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_notifications.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_notifications.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_item_notification.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_bg_pill_green.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/bg_pill_green.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_bg_pill_status.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/bg_pill_status.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_bg_icon_tile.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/bg_icon_tile.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_bg_floating_capsule.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/bg_floating_capsule.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_item_assignment.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/item_assignment.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/color_bottom_nav_tint.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/color/bottom_nav_tint.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_home_dashboard.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_home_dashboard.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_profile.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_wrench.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_wrench.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_assignments.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_assignments.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_phone.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_sync.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_sync.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_thermostat.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_thermostat.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_snowflake.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_snowflake.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_notifications.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_notifications.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_bg_pill_amber.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/bg_pill_amber.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_pause.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_pause.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_home.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_camera.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_camera.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_bg_pill_red.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/bg_pill_red.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_more.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_more.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_play.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_play.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_bg_circle_avatar.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/bg_circle_avatar.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_smart_charging.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_smart_charging.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_back.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_profile_settings.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_profile_settings.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_charging.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_charging.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/xml_file_paths.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_route.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_route.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_route_details.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_route_details.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_login.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/menu_menu_bottom_nav.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/menu/menu_bottom_nav.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_navigation.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_navigation.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_dot_amber.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/dot_amber.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_delivery_details.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_delivery_details.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_refresh.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_refresh.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_item_route_stop.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/item_route_stop.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_splash.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_battery.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_battery.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/layout_activity_battery_status.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_battery_status.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_dot_green.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/dot_green.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-debug-47:/drawable_ic_voltops_logo.xml.flat",
+        "source": "com.voltops.driver.app-main-49:/drawable/ic_voltops_logo.xml"
+    }
+]

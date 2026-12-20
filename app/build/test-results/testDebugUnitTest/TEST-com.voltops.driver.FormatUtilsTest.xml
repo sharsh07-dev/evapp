@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.voltops.driver.FormatUtilsTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-20T03:20:05" hostname="Harshs-MacBook-Air.local" time="0.001">
+  <properties/>
+  <testcase name="formatDurationMinutes_formatsSubHourAndHours" classname="com.voltops.driver.FormatUtilsTest" time="0.0"/>
+  <testcase name="formatStatusLabel_formatsReadableLabels" classname="com.voltops.driver.FormatUtilsTest" time="0.001"/>
+  <testcase name="formatDistanceKm_formatsOneDecimal" classname="com.voltops.driver.FormatUtilsTest" time="0.0"/>
+  <testcase name="formatRelativeTime_formatsRecentAndFallback" classname="com.voltops.driver.FormatUtilsTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,127 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function userDoc() {
+      return get(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    function hasUserProfile() {
+      return exists(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    function isActiveDriver() {
+      return isSignedIn()
+        && hasUserProfile()
+        && (userDoc().data.role == 'DRIVER' || userDoc().data.role == 'Driver' || userDoc().data.role == 'driver')
+        && (userDoc().data.active == true || userDoc().data.account_status == 'Active');
+    }
+
+    function isActiveManager() {
+      return isSignedIn()
+        && hasUserProfile()
+        && (userDoc().data.role == 'MANAGER' || userDoc().data.role == 'Manager' || userDoc().data.role == 'manager' || userDoc().data.role == 'ADMIN');
+    }
+
+    function userOrgId() {
+      return userDoc().data.organizationId != null
+        ? userDoc().data.organizationId
+        : userDoc().data.fleet_manager_id;
+    }
+
+    function sameOrg(docData) {
+      return isSignedIn() && (
+        (docData.organizationId != null && docData.organizationId == userOrgId()) ||
+        (docData.fleet_manager_id != null && docData.fleet_manager_id == userOrgId())
+      );
+    }
+
+    function isOwnerDriver(docData) {
+      return docData.driverId == request.auth.uid
+        || (userDoc().data.driver_id != null && docData.driver_id == userDoc().data.driver_id)
+        || (docData.assignedDriverId == request.auth.uid)
+        || (userDoc().data.driver_id != null && docData.assignedDriverId == userDoc().data.driver_id);
+    }
+
+    match /users/{uid} {
+      allow read: if isSignedIn() && (request.auth.uid == uid || isActiveManager());
+      allow update: if isActiveDriver()
+        && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['onDuty', 'fcmToken', 'updatedAt']);
+      allow create, delete: if isActiveManager();
+    }
+
+    match /drivers/{driverCode} {
+      allow read: if isSignedIn();
+      allow write: if isActiveManager();
+    }
+
+    match /vehicles/{vehicleId} {
+      allow read: if isActiveManager() || (isActiveDriver() && sameOrg(resource.data) && isOwnerDriver(resource.data));
+      allow write: if isActiveManager();
+    }
+
+    match /assignments/{assignmentId} {
+      allow read: if isActiveManager() || (isActiveDriver() && sameOrg(resource.data) && isOwnerDriver(resource.data));
+      allow update: if isActiveManager() || (isActiveDriver()
+        && sameOrg(resource.data)
+        && isOwnerDriver(resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['status', 'acceptedAt', 'startedAt', 'completedAt', 'syncedAt']));
+      allow create, delete: if isActiveManager();
+    }
+
+    match /trips/{tripId} {
+      allow read: if isActiveManager() || (isActiveDriver() && isOwnerDriver(resource.data));
+      allow update: if isActiveManager() || (isActiveDriver()
+        && isOwnerDriver(resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['status', 'acceptedAt', 'startedAt', 'completedAt', 'syncedAt']));
+      allow create, delete: if isActiveManager();
+    }
+
+    match /deliveries/{deliveryId} {
+      allow read: if isActiveManager() || (isActiveDriver() && sameOrg(resource.data) && isOwnerDriver(resource.data));
+      allow update: if isActiveManager() || (isActiveDriver()
+        && sameOrg(resource.data)
+        && isOwnerDriver(resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['status', 'proofOfDeliveryUrl', 'deliveryTimestamp',
+                       'deliveryLatitude', 'deliveryLongitude', 'failureReason', 'syncedAt']));
+      allow create, delete: if isActiveManager();
+    }
+
+    match /chargingAssignments/{chargingId} {
+      allow read: if isActiveManager() || (isActiveDriver() && isOwnerDriver(resource.data));
+      allow update: if isActiveManager() || (isActiveDriver()
+        && isOwnerDriver(resource.data)
+        && request.resource.data.diff(resource.data).affectedKeys()
+             .hasOnly(['status', 'updatedAt', 'syncedAt']));
+      allow create, delete: if isActiveManager();
+    }
+
+    match /notifications/{notificationId} {
+      allow read: if isActiveManager() || (isActiveDriver()
+        && (resource.data.recipientId == request.auth.uid
+            || (userDoc().data.driver_id != null && resource.data.driver_id == userDoc().data.driver_id)));
+      allow update: if isActiveDriver()
+        && (resource.data.recipientId == request.auth.uid
+            || (userDoc().data.driver_id != null && resource.data.driver_id == userDoc().data.driver_id))
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['read']);
+      allow create, delete: if isActiveManager();
+    }
+
+    match /operationalAlerts/{alertId} {
+      allow create: if isActiveDriver()
+        && sameOrg(request.resource.data)
+        && request.resource.data.driverId == request.auth.uid;
+      allow read: if isActiveManager() || (isActiveDriver() && sameOrg(resource.data) && resource.data.driverId == request.auth.uid);
+      allow update, delete: if isActiveManager();
+    }
+  }
+}

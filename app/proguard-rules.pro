@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keep class com.voltops.driver.models.** { *; }
+-dontwarn com.google.firebase.**

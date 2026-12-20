@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="map_grid">#DFE3E8</color>
+    <color name="map_land">#EAECEF</color>
+    <color name="map_road">#FFFFFF</color>
+    <color name="status_danger">#DC2626</color>
+    <color name="status_info">#1F6FEB</color>
+    <color name="status_success">#3F8A47</color>
+    <color name="status_warning">#D99B26</color>
+    <color name="text_muted">#9CA3AF</color>
+    <color name="text_on_accent">#FFFFFF</color>
+    <color name="text_primary">#111315</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="voltops_amber">#D99B26</color>
+    <color name="voltops_amber_soft">#FDF5E6</color>
+    <color name="voltops_bg">#F5F5F7</color>
+    <color name="voltops_black">#111315</color>
+    <color name="voltops_cyan">#1F6FEB</color>
+    <color name="voltops_green">#5D9652</color>
+    <color name="voltops_green_soft">#EBF4E9</color>
+    <color name="voltops_nav_bg">#FFFFFF</color>
+    <color name="voltops_stroke">#E5E7EB</color>
+    <color name="voltops_surface">#FFFFFF</color>
+    <color name="voltops_surface_subtle">#F1F2F4</color>
+    <string name="action_end_duty">End Duty</string>
+    <string name="action_mark_arrived">Mark as Arrived</string>
+    <string name="action_mark_delivered">Mark as Delivered</string>
+    <string name="action_navigate_gmaps">Navigate with Google Maps</string>
+    <string name="action_report_failed">Report Delivery Failed</string>
+    <string name="action_resume_route">RESUME TRACKING</string>
+    <string name="action_start_duty">Start Duty</string>
+    <string name="action_start_route">START ROUTE</string>
+    <string name="action_view_route">View Assigned Route</string>
+    <string name="app_name">VoltOps Driver</string>
+    <string name="brand_name">VoltOps</string>
+    <string name="brand_tagline">EV Fleet Intelligence &amp; Rider Operations</string>
+    <string name="btn_demo_sign_in">Quick Demo Driver Sign In</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="channel_assignments_id">voltops_assignments</string>
+    <string name="channel_assignments_name">Assignments &amp; Dispatch Alerts</string>
+    <string name="channel_tracking_id">voltops_route_tracking</string>
+    <string name="channel_tracking_name">Active Route GPS Tracking</string>
+    <string name="driver_only_notice">Public registration is disabled. Contact your VoltOps fleet administrator for driver credentials.</string>
+    <string name="firebase_database_url" translatable="false">https://evseva-3f25f-default-rtdb.firebaseio.com</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="gcm_defaultSenderId" translatable="false">637441924576</string>
+    <string name="google_api_key" translatable="false">AIzaSyDyURRZ3BN4zu6UL08TMJ8t8jlOa8pWc0A</string>
+    <string name="google_app_id" translatable="false">1:637441924576:android:b116d5b697b09a575cdf85</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDyURRZ3BN4zu6UL08TMJ8t8jlOa8pWc0A</string>
+    <string name="google_storage_bucket" translatable="false">evseva-3f25f.firebasestorage.app</string>
+    <string name="hint_email_phone">Driver ID (DR0001) or Email</string>
+    <string name="hint_password">Password</string>
+    <string name="login_subtitle">Authorized VoltOps drivers only</string>
+    <string name="login_title">Driver Sign In</string>
+    <string name="mode_firebase_live">LIVE FIREBASE SYNC</string>
+    <string name="mode_local_demo">LOCAL DEMO MODE (Simulated Telemetry &amp; Sync Queue)</string>
+    <string name="mode_offline">OFFLINE — Changes Queued Locally</string>
+    <string name="nav_assignments">Routes</string>
+    <string name="nav_battery">Battery</string>
+    <string name="nav_charging">Charging</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_profile">Profile</string>
+    <string name="project_id" translatable="false">evseva-3f25f</string>
+    <style name="Theme.VoltOpsDriver" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/voltops_bg</item>
+        <item name="android:colorBackground">@color/voltops_bg</item>
+        <item name="colorPrimary">@color/voltops_black</item>
+        <item name="colorOnPrimary">@color/text_on_accent</item>
+        <item name="colorSecondary">@color/voltops_green</item>
+        <item name="colorOnSecondary">@color/text_on_accent</item>
+        <item name="colorSurface">@color/voltops_surface</item>
+        <item name="colorSurfaceVariant">@color/voltops_surface_subtle</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/voltops_stroke</item>
+        <item name="colorError">@color/status_danger</item>
+        <item name="android:statusBarColor">@color/voltops_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/voltops_nav_bg</item>
+        <item name="materialCardViewStyle">@style/Widget.VoltOps.Card</item>
+    </style>
+    <style name="Theme.VoltOpsDriver.Splash" parent="Theme.VoltOpsDriver">
+        <item name="android:statusBarColor">@color/voltops_bg</item>
+        <item name="android:navigationBarColor">@color/voltops_bg</item>
+    </style>
+    <style name="Widget.VoltOps.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/voltops_nav_bg</item>
+        <item name="itemIconTint">@color/bottom_nav_tint</item>
+        <item name="itemTextColor">@color/bottom_nav_tint</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.VoltOps.BottomNav.Indicator</item>
+    </style>
+    <style name="Widget.VoltOps.BottomNav.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/voltops_surface_subtle</item>
+    </style>
+    <style name="Widget.VoltOps.Button.Danger" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/voltops_surface</item>
+        <item name="strokeColor">@color/status_danger</item>
+        <item name="android:textColor">@color/status_danger</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Widget.VoltOps.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/voltops_black</item>
+        <item name="android:textColor">@color/text_on_accent</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+    <style name="Widget.VoltOps.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/voltops_surface</item>
+        <item name="strokeColor">@color/voltops_stroke</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Widget.VoltOps.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/voltops_surface</item>
+        <item name="strokeColor">@color/voltops_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">1dp</item>
+    </style>
+</resources>

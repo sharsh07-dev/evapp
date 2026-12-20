@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.VoltOpsDriver" parent="Theme.Material3.Light.NoActionBar">
+        <item name="android:windowBackground">@color/voltops_bg</item>
+        <item name="android:colorBackground">@color/voltops_bg</item>
+        <item name="colorPrimary">@color/voltops_black</item>
+        <item name="colorOnPrimary">@color/text_on_accent</item>
+        <item name="colorSecondary">@color/voltops_green</item>
+        <item name="colorOnSecondary">@color/text_on_accent</item>
+        <item name="colorSurface">@color/voltops_surface</item>
+        <item name="colorSurfaceVariant">@color/voltops_surface_subtle</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="colorOnSurfaceVariant">@color/text_secondary</item>
+        <item name="colorOutline">@color/voltops_stroke</item>
+        <item name="colorError">@color/status_danger</item>
+        <item name="android:statusBarColor">@color/voltops_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/voltops_nav_bg</item>
+        <item name="materialCardViewStyle">@style/Widget.VoltOps.Card</item>
+    </style>
+
+    <style name="Theme.VoltOpsDriver.Splash" parent="Theme.VoltOpsDriver">
+        <item name="android:statusBarColor">@color/voltops_bg</item>
+        <item name="android:navigationBarColor">@color/voltops_bg</item>
+    </style>
+
+    <style name="Widget.VoltOps.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardBackgroundColor">@color/voltops_surface</item>
+        <item name="strokeColor">@color/voltops_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">22dp</item>
+        <item name="cardElevation">1dp</item>
+    </style>
+
+    <style name="Widget.VoltOps.Button.Primary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/voltops_black</item>
+        <item name="android:textColor">@color/text_on_accent</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:minHeight">54dp</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <style name="Widget.VoltOps.Button.Secondary" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/voltops_surface</item>
+        <item name="strokeColor">@color/voltops_stroke</item>
+        <item name="strokeWidth">1.5dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.VoltOps.Button.Danger" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/voltops_surface</item>
+        <item name="strokeColor">@color/status_danger</item>
+        <item name="android:textColor">@color/status_danger</item>
+        <item name="cornerRadius">28dp</item>
+        <item name="android:minHeight">50dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.VoltOps.BottomNav" parent="Widget.Material3.BottomNavigationView">
+        <item name="android:background">@color/voltops_nav_bg</item>
+        <item name="itemIconTint">@color/bottom_nav_tint</item>
+        <item name="itemTextColor">@color/bottom_nav_tint</item>
+        <item name="itemActiveIndicatorStyle">@style/Widget.VoltOps.BottomNav.Indicator</item>
+    </style>
+
+    <style name="Widget.VoltOps.BottomNav.Indicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/voltops_surface_subtle</item>
+    </style>
+</resources>

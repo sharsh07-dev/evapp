@@ -1,0 +1,42 @@
+{
+  "users": {
+    "drv-arjun-104": {
+      "name": "Arjun Mehta",
+      "email": "arjun.driver@voltops.io",
+      "phone": "+91 98765 43210",
+      "role": "DRIVER",
+      "employeeId": "VLT-DRV-104",
+      "organizationId": "org-voltops-blr",
+      "depotId": "depot-blr-central",
+      "active": true,
+      "assignedVehicleId": "EV-024"
+    }
+  },
+  "vehicles": {
+    "EV-024": {
+      "registrationNumber": "KA-01-EV-024",
+      "model": "Tata Ace EV Cargo",
+      "batteryCapacityKwh": 21.3,
+      "currentSOC": 72,
+      "estimatedRangeKm": 85.0,
+      "status": "ASSIGNED",
+      "assignedDriverId": "drv-arjun-104",
+      "organizationId": "org-voltops-blr",
+      "depotId": "depot-blr-central"
+    }
+  },
+  "assignments": {
+    "ASN-2026-041": {
+      "assignmentId": "ASN-2026-041",
+      "driverId": "drv-arjun-104",
+      "vehicleId": "EV-024",
+      "organizationId": "org-voltops-blr",
+      "depotId": "depot-blr-central",
+      "orderIds": ["ORD-901", "ORD-902", "ORD-903", "ORD-904"],
+      "totalDistanceKm": 18.0,
+      "estimatedDurationMinutes": 52,
+      "predictedArrivalSOC": 54,
+      "status": "NEW"
+    }
+  }
+}

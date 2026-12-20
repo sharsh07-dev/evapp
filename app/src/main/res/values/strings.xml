@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoltOps Driver</string>
+    <string name="brand_name">VoltOps</string>
+    <string name="brand_tagline">EV Fleet Intelligence &amp; Rider Operations</string>
+
+    <!-- Demo Mode Banner -->
+    <string name="mode_local_demo">LOCAL DEMO MODE (Simulated Telemetry &amp; Sync Queue)</string>
+    <string name="mode_firebase_live">LIVE FIREBASE SYNC</string>
+    <string name="mode_offline">OFFLINE — Changes Queued Locally</string>
+
+    <!-- Login -->
+    <string name="login_title">Driver Sign In</string>
+    <string name="login_subtitle">Authorized VoltOps drivers only</string>
+    <string name="hint_email_phone">Driver ID (DR0001) or Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="btn_demo_sign_in">Quick Demo Driver Sign In</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="driver_only_notice">Public registration is disabled. Contact your VoltOps fleet administrator for driver credentials.</string>
+
+    <!-- Dashboard -->
+    <string name="nav_home">Home</string>
+    <string name="nav_assignments">Routes</string>
+    <string name="nav_battery">Battery</string>
+    <string name="nav_charging">Charging</string>
+    <string name="nav_profile">Profile</string>
+    <string name="action_start_duty">Start Duty</string>
+    <string name="action_end_duty">End Duty</string>
+    <string name="action_view_route">View Assigned Route</string>
+
+    <!-- Route & Delivery -->
+    <string name="action_start_route">START ROUTE</string>
+    <string name="action_resume_route">RESUME TRACKING</string>
+    <string name="action_navigate_gmaps">Navigate with Google Maps</string>
+    <string name="action_mark_arrived">Mark as Arrived</string>
+    <string name="action_mark_delivered">Mark as Delivered</string>
+    <string name="action_report_failed">Report Delivery Failed</string>
+
+    <!-- Notifications -->
+    <string name="channel_assignments_id">voltops_assignments</string>
+    <string name="channel_assignments_name">Assignments &amp; Dispatch Alerts</string>
+    <string name="channel_tracking_id">voltops_route_tracking</string>
+    <string name="channel_tracking_name">Active Route GPS Tracking</string>
+</resources>

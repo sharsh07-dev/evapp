@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_battery_status.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_battery_status.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_delivery_details.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_delivery_details.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_home_dashboard.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_home_dashboard.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_notifications.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_notifications.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_assignments.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_assignments.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/item_route_stop.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/item_route_stop.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_route_details.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_route_details.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/item_notification.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/item_notification.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_smart_charging.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_smart_charging.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/item_assignment.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/item_assignment.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_splash.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_login.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.voltops.driver.app-mergeDebugResources-46:/layout/activity_profile_settings.xml",
+        "source": "com.voltops.driver.app-main-49:/layout/activity_profile_settings.xml"
+    }
+]

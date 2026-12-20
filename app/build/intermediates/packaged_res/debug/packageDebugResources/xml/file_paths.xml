@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="pod_images"
+        path="pod_images/" />
+    <cache-path
+        name="pod_cache"
+        path="pod_cache/" />
+</paths>

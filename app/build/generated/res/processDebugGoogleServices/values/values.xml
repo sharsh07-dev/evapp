@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="firebase_database_url" translatable="false">https://evseva-3f25f-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">637441924576</string>
+    <string name="google_api_key" translatable="false">AIzaSyDyURRZ3BN4zu6UL08TMJ8t8jlOa8pWc0A</string>
+    <string name="google_app_id" translatable="false">1:637441924576:android:b116d5b697b09a575cdf85</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyDyURRZ3BN4zu6UL08TMJ8t8jlOa8pWc0A</string>
+    <string name="google_storage_bucket" translatable="false">evseva-3f25f.firebasestorage.app</string>
+    <string name="project_id" translatable="false">evseva-3f25f</string>
+</resources>
